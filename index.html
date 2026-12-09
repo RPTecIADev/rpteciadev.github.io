@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- Segurança Cibernética & Políticas de Proteção -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://api.whatsapp.com;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  
+  <title>RPTecIADev | Rafael Rodrigues Pereira - Técnico em Eletrônica & Desenvolvedor Web</title>
+  <meta name="description" content="Manutenção especializada em consoles e eletrônica de precisão, desenvolvimento de landing pages de alta conversão, aplicações web e soluções com inteligência artificial. Atendimento seguro em SP e remoto.">
+  <meta name="keywords" content="Técnico em Eletrônica, Manutenção de Consoles, PS4, PS5, Xbox, Nintendo Switch, Desenvolvimento Web, Landing Page, HTML, CSS, JavaScript, Inteligência Artificial, Cibersegurança, RPTecIADev, Rafael Rodrigues Pereira">
+  <meta name="author" content="Rafael Rodrigues Pereira">
+
+  <!-- Open Graph / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RPTecIADev | Hardware & Software sob Medida com Segurança">
+  <meta property="og:description" content="Técnico em Eletrônica especializado em consoles e Desenvolvedor Front-End/IA. Do circuito ao código com máxima blindagem e performance.">
+  <meta property="og:image" content="./assets/images/logo.jpg">
+  <meta property="og:url" content="https://rpteciadev.github.io/">
+
+  <link rel="icon" type="image/png" href="./assets/images/logo.png">
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Estilos Customizados -->
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Canvas Interativo de Circuitos em Segundo Plano -->
+  <canvas id="circuit-canvas"></canvas>
+
+  <!-- Cabeçalho & Barra de Navegação -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#inicio" class="brand-link" aria-label="Página Inicial RPTecIADev">
+          <img src="./assets/images/logo.jpg" alt="Logo RPTecIADev" class="brand-logo-img">
+          <div class="brand-text">
+            <span class="brand-name">RPTecIADev &bull;</span>
+            <span class="brand-tagline">HARDWARE &amp; SOFTWARE</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#seguranca">Cibersegurança</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="#orcamento" class="btn btn-primary btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento Rápido
+          </a>
+          <button class="menu-toggle" aria-label="Abrir Menu de Navegação" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Hero Principal -->
+    <section class="hero-section" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="pulse-dot"></span>
+              <span>HARDWARE, SOFTWARE &amp; BLINDAGEM DIGITAL</span>
+            </div>
+
+            <h1 class="hero-title">
+              Do Circuito ao Código: <br>
+              <span class="highlight-cyan">Eletrônica Especializada</span> &amp; 
+              <span class="highlight-purple">Desenvolvimento Web com IA</span>
+            </h1>
+
+            <p class="hero-description">
+              Manutenção avançada em consoles e equipamentos eletrônicos diversos, aliada à criação de landing pages modernas, aplicações web interativas e soluções com inteligência artificial. Rigor técnico, garantia e proteção integral contra falhas e golpes cibernéticos.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#servicos" class="btn btn-primary">
+                <i class="fa-solid fa-microchip"></i> Serviços em Eletrônica
+              </a>
+              <a href="#orcamento" class="btn btn-purple">
+                <i class="fa-solid fa-code"></i> Criar Landing Page / Sistema Web
+              </a>
+              <a href="https://api.whatsapp.com/send?phone=5511965941297&text=Ol%C3%A1%2C%20Rafael!%20Gostaria%20de%20um%20atendimento%20especializado." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Direto
+              </a>
+            </div>
+
+            <!-- Terminal Interativo Cyberpunk -->
+            <div class="hero-terminal">
+              <div class="terminal-bar">
+                <div class="terminal-dots">
+                  <span class="dot-red"></span>
+                  <span class="dot-yellow"></span>
+                  <span class="dot-green"></span>
+                </div>
+                <div class="terminal-title">rafael@rpteciadev: ~</div>
+              </div>
+              <div class="terminal-content">
+                <div class="terminal-line">
+                  <span class="term-prompt">rafael@rpteciadev:~$</span> 
+                  <span id="typing-text"></span><span class="cursor-blink"></span>
+                </div>
+                <div class="terminal-line" style="margin-top: 6px; font-size: 0.78rem; opacity: 0.85;">
+                  <span style="color: #64748b;">// Bancada antiestática ESD &bull; Desenvolvedor &bull; IA &bull; Código Seguro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lado Visual: Foto do Rafael com Moldura Cyberpunk -->
+          <div class="hero-visual">
+            <div class="profile-card-wrapper">
+              <div class="profile-card">
+                <div class="profile-img-container">
+                  <img src="./assets/images/rafael-perfil.png" alt="Rafael Rodrigues Pereira - Técnico em Eletrônica e Desenvolvedor" class="profile-img">
+                </div>
+                <h2 class="profile-name">Rafael Rodrigues Pereira</h2>
+                <div class="profile-role">CEO &bull; Técnico &bull; Desenvolvedor &bull; IA</div>
+                
+                <div class="profile-tags">
+                  <span class="tag-badge">Eletrônica &amp; Consoles</span>
+                  <span class="tag-badge">HTML / CSS / JS</span>
+                  <span class="tag-badge">IA &amp; ML</span>
+                  <span class="tag-badge">Segurança Cibernética</span>
+                </div>
+
+                <div class="status-pill">
+                  <span class="status-dot"></span>
+                  <span>Bancada &amp; Projetos Ativos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Métricas & Destaques de Confiança -->
+    <section class="metrics-section">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-number">+10 Anos</div>
+            <div class="metric-label">Prática, formação técnica e experiência com tecnologia</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">Consoles &amp; PCBs</div>
+            <div class="metric-label">Especialista em reparos de PlayStation, Xbox e Nintendo</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">Web &amp; Landing Pages</div>
+            <div class="metric-label">Projetos responsivos com foco em performance e conversão</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">100% Blindado</div>
+            <div class="metric-label">Práticas seguras de hardware e código livre de vulnerabilidades</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Serviços Duplo Pilar: Eletrônica vs Desenvolvimento Web -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Áreas de Atuação Especializada</span>
+          <h2 class="section-title">Soluções Completas em Hardware e Software</h2>
+          <p class="section-description">
+            A convergência entre a precisão da eletrônica de bancada e a inovação do desenvolvimento de software, entregando qualidade inquestionável para seu equipamento ou presença digital.
+          </p>
+        </div>
+
+        <!-- Abas Interativas -->
+        <div class="services-tabs-nav">
+          <button class="tab-btn active-eletronica" data-tab="eletronica">
+            <i class="fa-solid fa-gamepad"></i> Técnico em Eletrônica &amp; Consoles
+          </button>
+          <button class="tab-btn" data-tab="dev">
+            <i class="fa-solid fa-laptop-code"></i> Desenvolvimento Web &amp; IA
+          </button>
+        </div>
+
+        <!-- Conteúdo Aba 1: Eletrônica & Consoles -->
+        <div class="tab-pane active" id="tab-eletronica">
+          <div class="cards-grid">
+            <div class="service-card cyan">
+              <div class="service-icon-box icon-cyan">
+                <i class="fa-solid fa-gamepad"></i>
+              </div>
+              <h3 class="service-title">Reparo e Manutenção de Consoles</h3>
+              <p class="service-text">
+                Diagnóstico minucioso e conserto de PlayStation (PS4, PS5), Xbox (One, Series S/X) e Nintendo Switch. Solução para problemas de luz azul/branca, desligamento repentino e falhas de leitura e software.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Reparo de portas HDMI e conectores USB</li>
+                <li><i class="fa-solid fa-check"></i> Recuperação de fontes e circuitos de alimentação</li>
+                <li><i class="fa-solid fa-check"></i> Substituição e upgrade de HD para SSD</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-secondary btn-sm">Solicitar Reparo de Console</a>
+            </div>
+
+            <div class="service-card cyan">
+              <div class="service-icon-box icon-cyan">
+                <i class="fa-solid fa-fan"></i>
+              </div>
+              <h3 class="service-title">Prevenção Térmica &amp; Limpeza Profunda</h3>
+              <p class="service-text">
+                Desoxidação completa com banho ultrassônico e aplicação de pasta térmica de alta condutividade ou thermal pads de grau industrial, eliminando superaquecimento e ruídos excessivos.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Troca térmica de alta performance</li>
+                <li><i class="fa-solid fa-check"></i> Limpeza de dissipadores e coolers</li>
+                <li><i class="fa-solid fa-check"></i> Prolongamento comprovado da vida útil do console</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-secondary btn-sm">Agendar Limpeza Preventiva</a>
+            </div>
+
+            <div class="service-card cyan">
+              <div class="service-icon-box icon-cyan">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <h3 class="service-title">Eletrônica em Placa (PCB) &amp; SMD</h3>
+              <p class="service-text">
+                Análise com instrumentos de bancada (osciloscópio, multímetro de precisão, estação de retrabalho). Microssoldagem de componentes SMD, reguladores de tensão, CI de vídeo e fusíveis.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Detecção de curto-circuito em linhas de força</li>
+                <li><i class="fa-solid fa-check"></i> Substituição de circuitos integrados danificados</li>
+                <li><i class="fa-solid fa-check"></i> Bancada com aterramento e proteção antiestática ESD</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-secondary btn-sm">Diagnosticar Placa</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Conteúdo Aba 2: Desenvolvimento Web & IA -->
+        <div class="tab-pane" id="tab-dev">
+          <div class="cards-grid">
+            <div class="service-card purple">
+              <div class="service-icon-box icon-purple">
+                <i class="fa-solid fa-rocket"></i>
+              </div>
+              <h3 class="service-title">Landing Pages de Alta Conversão</h3>
+              <p class="service-text">
+                Páginas modernas criadas sob medida com HTML, CSS e JavaScript. Foco absoluto em velocidade ultrarrápida de carregamento, design responsivo para smartphones e máxima conversão de vendas.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Design exclusivo alinhado à sua marca</li>
+                <li><i class="fa-solid fa-check"></i> Integração direta com WhatsApp e meios de pagamento</li>
+                <li><i class="fa-solid fa-check"></i> Otimização SEO para busca orgânica no Google</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-purple btn-sm">Criar Minha Landing Page</a>
+            </div>
+
+            <div class="service-card purple">
+              <div class="service-icon-box icon-purple">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <h3 class="service-title">Soluções com Inteligência Artificial</h3>
+              <p class="service-text">
+                Como Tecnólogo e Técnico em IA &amp; Machine Learning em formação, implemento automações inteligentes, chatbots de atendimento para negócios e integração de modelos generativos às rotinas da sua empresa.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Atendimento automatizado inteligente 24/7</li>
+                <li><i class="fa-solid fa-check"></i> Integrações via APIs modernas de IA</li>
+                <li><i class="fa-solid fa-check"></i> Eficiência e redução de tarefas repetitivas</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-purple btn-sm">Integrar IA no Meu Negócio</a>
+            </div>
+
+            <div class="service-card purple">
+              <div class="service-icon-box icon-purple">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="service-title">Aplicações Web Interativas &amp; Jogos</h3>
+              <p class="service-text">
+                Criação de páginas gamificadas, catálogos interativos e sistemas front-end envolventes com manipulação avançada de DOM, animações fluidas e compatibilidade entre todos os navegadores.
+              </p>
+              <ul class="service-checklist">
+                <li><i class="fa-solid fa-check"></i> Código limpo, modular e de fácil manutenção</li>
+                <li><i class="fa-solid fa-check"></i> Aplicações interativas em JavaScript nativo</li>
+                <li><i class="fa-solid fa-check"></i> Total acessibilidade e usabilidade UX/UI</li>
+              </ul>
+              <a href="#orcamento" class="btn btn-purple btn-sm">Desenvolver Aplicação</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Cibersegurança & Prevenção Contra Golpes e Ataques -->
+    <section class="section security-section" id="seguranca">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Segurança da Informação &bull; Confiança Total</span>
+          <h2 class="section-title">Blindagem Digital, Prevenção a Ataques e Combate a Golpes</h2>
+          <p class="section-description">
+            Tanto na bancada quanto no ambiente digital, a proteção contra infecções, softwares maliciosos e fraudes de engenharia social é prioridade inegociável.
+          </p>
+        </div>
+
+        <div class="security-banner">
+          <div class="security-shield-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="security-banner-text">
+            <h3>Autenticidade Verificada RPTecIADev</h3>
+            <p>
+              Para combater golpes e clonagens, certifique-se de que qualquer transação ou conversa seja realizada <strong>exclusivamente pelos nossos canais oficiais</strong> listados nesta página: WhatsApp <strong>(11) 96594-1297</strong> e Chave PIX E-mail <strong>rpteciadev@gmail.com</strong>. Nunca solicitamos senhas, dados de cartões ou códigos de verificação recebidos por SMS.
+            </p>
+          </div>
+        </div>
+
+        <div class="security-grid">
+          <div class="security-card">
+            <span class="sec-badge">PROTEÇÃO DE HARDWARE</span>
+            <h4>Segurança contra Infecções USB &amp; Firmware</h4>
+            <p>
+              Consoles e computadores são vulneráveis a malwares transmitidos por pendrives e mídias externas. Executamos higienização digital, checagem de integridade de firmwares oficiais e backup seguro de dados para evitar perda irreversível ou "bricking" do sistema.
+            </p>
+          </div>
+
+          <div class="security-card">
+            <span class="sec-badge">DESENVOLVIMENTO SEGURO</span>
+            <h4>Código Limpo &amp; Diretrizes OWASP</h4>
+            <p>
+              Todas as páginas e sistemas desenvolvidos seguem princípios de <em>Security by Design</em>: sanitização rígida contra injeções (XSS, SQLi), políticas de cabeçalhos de segurança (CSP, Clickjacking) e conformidade integral com a privacidade do usuário (LGPD).
+            </p>
+          </div>
+
+          <div class="security-card">
+            <span class="sec-badge">ENGENHARIA SOCIAL &bull; ANTIFRAUDE</span>
+            <h4>Combate Ativo a Golpes &amp; Phishing</h4>
+            <p>
+              Orientamos clientes sobre como identificar falsos e-mails, clonagem de WhatsApp e ofertas enganosas de serviços técnicos. Nossos laudos contam com registro fotográfico e transparência em cada componente substituído.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfólio Interativo com Filtros -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Casos Práticos &amp; Projetos</span>
+          <h2 class="section-title">Portfólio em Destaque</h2>
+          <p class="section-description">
+            Explore projetos web reais desenvolvidos em HTML, CSS e JavaScript, além de nossos registros de manutenção e parcerias acadêmicas.
+          </p>
+        </div>
+
+        <div class="portfolio-filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos os Projetos</button>
+          <button class="filter-btn" data-filter="web">Desenvolvimento Web</button>
+          <button class="filter-btn" data-filter="games">Games Web</button>
+          <button class="filter-btn" data-filter="eletronica">Eletrônica &amp; Consoles</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Card 1: Jogo da Demência -->
+          <div class="portfolio-card" data-category="games">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-brain portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Games Web</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Jogo da Demência</h3>
+              <p>Jogo interativo desenvolvido em JavaScript puro que desafia a memória, o foco e a agilidade mental em partidas rápidas, dinâmicas e divertidas direto no navegador.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://rpteciadev.github.io/JSGame-Demencia/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Jogar Online</a>
+                <a href="https://github.com/RPTecIADev/JSGame-Demencia" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Jo-Ken-Pô Yu-Gi-Oh! -->
+          <div class="portfolio-card" data-category="games">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-gamepad portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Games Web</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>JSGame: Jo-Ken-Pô Yu-Gi-Oh!</h3>
+              <p>Arena interativa onde a mecânica do Pedra, Papel e Tesoura se funde ao poder dos Monstros de Duelo com lógica em JavaScript e trilhas sonoras imersivas.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Audio API</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://rpteciadev.github.io/JSGame-Jo-Ken-po-Yu-Gi-Oh/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Jogar Online</a>
+                <a href="https://github.com/RPTecIADev/JSGame-Jo-Ken-po-Yu-Gi-Oh" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Enciclopédia de Consoles -->
+          <div class="portfolio-card" data-category="web">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-tv portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Web Dev</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Video Game Console Encyclopedia</h3>
+              <p>Enciclopédia interativa para entusiastas de videogames, permitindo consultar dados, gerações e fichas técnicas completas de diversos consoles históricos.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Banco de Dados</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://video-games-kappa.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver Enciclopédia</a>
+                <a href="https://github.com/RPTecIADev/VideoGames" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: One Piece Project -->
+          <div class="portfolio-card" data-category="web">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-compass-drafting portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Web Dev</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Projeto One Piece Landing Page</h3>
+              <p>Landing page temática com manipulação avançada de DOM para alternância interativa entre personagens, transições dinâmicas de cenário e design imersivo.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS Moderno</span>
+                <span class="tech-tag">DOM Manipulation</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://rpteciadev.github.io/projeto-one-piece/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Acessar Site</a>
+                <a href="https://github.com/RPTecIADev/projeto-one-piece" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Conecta Tech DIO -->
+          <div class="portfolio-card" data-category="web">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-graduation-cap portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Web &amp; Comunidade</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Conecta Tech | Embaixador DIO</h3>
+              <p>Plataforma de divulgação de trilhas gratuitas de formação em Inteligência Artificial, Cloud e Desenvolvimento em parceria com Santander e DIO.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">Filtros JS</span>
+                <span class="tech-tag">Campus Expert</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://rpteciadev.github.io/conecta_tech/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver Conecta Tech</a>
+                <a href="https://www.dio.me/sign-up?ref=AF5JXY0TXLO5" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Inscreva-se DIO</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6: Bancada de Eletrônica & Reparo de Consoles -->
+          <div class="portfolio-card" data-category="eletronica">
+            <div class="portfolio-thumb">
+              <i class="fa-solid fa-screwdriver-wrench portfolio-thumb-icon"></i>
+              <span class="portfolio-category-badge">Eletrônica</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Laboratório de Bancada &amp; Reparos</h3>
+              <p>Casos reais de diagnóstico e recuperação de consoles com sintomas críticos: placas em curto, reconstrução de trilhas rompidas e trocas térmicas com pasta premium.</p>
+              <div class="portfolio-techs">
+                <span class="tech-tag">Osciloscópio</span>
+                <span class="tech-tag">SMD Rework</span>
+                <span class="tech-tag">PS4 / PS5 / Xbox</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="#orcamento" class="btn btn-primary btn-sm">Consultar Meu Aparelho</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobre o Rafael Rodrigues Pereira -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-card">
+            <img src="./assets/images/rafael-perfil.png" alt="Rafael Rodrigues Pereira">
+            <div class="about-floating-stat">
+              <strong>São Bernardo do Campo &bull; SP</strong>
+              <span>Atendimento Presencial e Remoto</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-subtitle">Perfil Profissional</span>
+            <h3>Rafael Rodrigues Pereira</h3>
+            <p>
+              Profissional multifacetado e apaixonado pela tecnologia em todas as suas camadas: desde os microcomponentes em uma placa de circuito impresso até os algoritmos inteligentes e interfaces responsivas da web moderna.
+            </p>
+            <p>
+              Como <strong>Técnico em Eletrônica</strong>, aplico métodos científicos de bancada, diagnóstico elétrico preciso e procedimentos rigorosos de segurança e controle térmico. Como <strong>Desenvolvedor</strong> e <strong>Tecnólogo em Inteligência Artificial</strong>, crio páginas web leves, rápidas e orientadas à conversão com HTML, CSS e JavaScript puro.
+            </p>
+
+            <ul class="credentials-list">
+              <li class="credential-item">
+                <i class="fa-solid fa-microchip credential-icon"></i>
+                <div class="credential-text">
+                  <h5>Técnico em Eletrônica Especializado</h5>
+                  <p>Reparo de consoles de videogame, fontes de alimentação e análise de componentes SMD.</p>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <i class="fa-solid fa-brain credential-icon"></i>
+                <div class="credential-text">
+                  <h5>Tecnólogo &amp; Técnico em Inteligência Artificial e Machine Learning</h5>
+                  <p>Formação voltada a modelos neurais, automações e integração com ecossistemas digitais.</p>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <i class="fa-solid fa-code credential-icon"></i>
+                <div class="credential-text">
+                  <h5>Técnico em Informática para Internet &amp; Desenvolvimento de Sistemas</h5>
+                  <p>Criação de landing pages, jogos interativos e aplicações com HTML5, CSS3 e JavaScript.</p>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <i class="fa-solid fa-star credential-icon"></i>
+                <div class="credential-text">
+                  <h5>Embaixador Universitário DIO Campus Expert</h5>
+                  <p>Incentivo à educação tecnológica e conexões de talentos com grandes oportunidades do mercado tech.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador Interativo de Orçamento no WhatsApp -->
+    <section class="section quote-section" id="orcamento">
+      <div class="container">
+        <div class="quote-box">
+          <div class="section-header" style="margin-bottom: 30px;">
+            <span class="section-subtitle">Atendimento Imediato</span>
+            <h2 class="section-title">Simule seu Orçamento Seguro</h2>
+            <p class="section-description">
+              Selecione o serviço desejado, preencha os detalhes e receba um atendimento direto com o Rafael via WhatsApp verificado, com laudo transparente e sem burocracia.
+            </p>
+          </div>
+
+          <form id="quote-generator-form">
+            <div class="quote-form-grid">
+              <div class="form-group">
+                <label for="client-name"><i class="fa-solid fa-user"></i> Seu Nome ou Empresa *</label>
+                <input type="text" id="client-name" class="form-input" placeholder="Ex: Carlos Silva" required maxlength="60">
+              </div>
+
+              <div class="form-group">
+                <label for="service-type"><i class="fa-solid fa-gear"></i> Tipo de Serviço Desejado *</label>
+                <select id="service-type" class="form-select" required>
+                  <option value="" disabled selected>Selecione uma opção...</option>
+                  <option value="Manutenção de Console (PS4, PS5, Xbox, Switch)">Manutenção de Console (PS4, PS5, Xbox, Switch)</option>
+                  <option value="Limpeza Preventiva e Troca Térmica">Limpeza Preventiva e Troca da Pasta Térmica Profissional</option>
+                  <option value="Reparo em Placa Eletrônica / SMD">Reparo em Placa Eletrônica / Componentes SMD</option>
+                  <option value="Criação de Landing Page Profissional">Criação de Landing Page Profissional</option>
+                  <option value="Desenvolvimento Web / Aplicação sob Medida">Desenvolvimento Web / Aplicação sob Medida</option>
+                  <option value="Integração de Inteligência Artificial / Chatbot">Integração de Inteligência Artificial / Chatbot</option>
+                  <option value="Outro Serviço Técnico">Outro Serviço Técnico</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="service-details"><i class="fa-solid fa-circle-info"></i> Modelo do Aparelho ou Ideia do Projeto</label>
+                <textarea id="service-details" class="form-textarea" placeholder="Descreva brevemente: modelo do console (ex.: PS4 Slim não dá vídeo), detalhes do site que deseja criar ou recursos de IA..." maxlength="300"></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="service-urgency"><i class="fa-solid fa-stopwatch"></i> Previsão ou Urgência Desejada</label>
+                <select id="service-urgency" class="form-select">
+                  <option value="Sem urgência imediata (avaliação de rotina)">Sem urgência imediata (avaliação de rotina)</option>
+                  <option value="Esta semana (prioridade padrão)">Esta semana (prioridade padrão)</option>
+                  <option value="Urgente / Aparelho parado ou lançamento imediato">Urgente / Aparelho parado ou lançamento imediato</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="security-consent">
+              <input type="checkbox" id="security-consent-check" required>
+              <label for="security-consent-check">
+                Concordo em encaminhar estas informações para o canal oficial de atendimento WhatsApp <strong>+55 (11) 96594-1297</strong> com total confidencialidade e respeito à privacidade (LGPD).
+              </label>
+            </div>
+
+            <div style="text-align: center;">
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%; max-width: 380px; font-size: 1.05rem; padding: 1rem;">
+                <i class="fa-brands fa-whatsapp" style="font-size: 1.3rem;"></i> Iniciar Conversa no WhatsApp Oficial
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cartão Digital Rápido & PIX Seguro (Inspirado no Taggo) -->
+    <section class="digital-card-section" id="contato">
+      <div class="container">
+        <div class="digital-card-box">
+          <span class="section-subtitle">Canais Oficiais &amp; Pagamento</span>
+          <h2 class="section-title" style="font-size: 1.9rem;">Cartão Digital &amp; Conexão Direta</h2>
+          <p class="section-description" style="margin-bottom: 20px;">
+            Acesse as redes sociais verificadas do Rafael ou realize pagamentos de forma direta e segura.
+          </p>
+
+          <div class="quick-links-grid">
+            <a href="https://www.linkedin.com/in/rafaelrpereira/" target="_blank" rel="noopener noreferrer" class="quick-link-item">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/RPTecIADev" target="_blank" rel="noopener noreferrer" class="quick-link-item">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+
+            <a href="http://www.instagram.com/rpteciadev" target="_blank" rel="noopener noreferrer" class="quick-link-item">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+
+            <a href="http://www.youtube.com/@RPTecIADev" target="_blank" rel="noopener noreferrer" class="quick-link-item">
+              <i class="fa-brands fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
+          </div>
+
+          <div class="pix-box">
+            <div class="pix-info">
+              <span>CHAVE PIX OFICIAL (E-MAIL VERIFICADO):</span>
+              <strong>rpteciadev@gmail.com</strong>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <button class="btn btn-primary btn-sm" id="btn-copy-pix">
+                <i class="fa-regular fa-copy"></i> Copiar Chave PIX
+              </button>
+              <button class="btn btn-secondary btn-sm" id="btn-copy-mail">
+                <i class="fa-regular fa-envelope"></i> Copiar E-mail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-link">
+            <img src="./assets/images/logo.jpg" alt="Logo RPTecIADev" class="brand-logo-img">
+            <div class="brand-text">
+              <span class="brand-name">RPTecIADev &bull;</span>
+              <span class="brand-tagline">DO CIRCUITO AO CÓDIGO</span>
+            </div>
+          </div>
+          <p>
+            Manutenção especializada em consoles e equipamentos eletrônicos, e criação de landing pages e aplicações web com inteligência artificial.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Página Inicial</a></li>
+            <li><a href="#servicos">Serviços Técnicos</a></li>
+            <li><a href="#seguranca">Cibersegurança</a></li>
+            <li><a href="#portfolio">Portfólio &amp; Games</a></li>
+            <li><a href="#orcamento">Simulador de Orçamento</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato &amp; Localização</h4>
+          <ul class="footer-links">
+            <li><a href="https://api.whatsapp.com/send?phone=5511965941297" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> (11) 96594-1297</a></li>
+            <li><a href="mailto:rpteciadev@gmail.com"><i class="fa-regular fa-envelope"></i> rpteciadev@gmail.com</a></li>
+            <li><span style="color: var(--text-muted);"><i class="fa-solid fa-location-dot"></i> São Bernardo do Campo / SP</span></li>
+            <li><a href="https://taggo.one/rpteciadev" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-address-card"></i> Cartão Taggo Oficial</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 RPTecIADev &bull; Rafael Rodrigues Pereira. Todos os direitos reservados.
+        </div>
+        <div class="footer-security-seal">
+          <i class="fa-solid fa-lock"></i>
+          <span>Ambiente Seguro &bull; Proteção de Dados LGPD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de WhatsApp -->
+  <a href="https://api.whatsapp.com/send?phone=5511965941297&text=Ol%C3%A1%2C%20Rafael!%20Vim%20pela%20Landing%20Page%20e%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Fale conosco no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Script Principal -->
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
